@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-culture-learning-simulation-theme-directory
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Emacs 3D culture learning simulation theme directory — SigmaOS component
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~340 non-empty LOC
 - **Tests:** `tests/` present
@@ -25,6 +25,20 @@ Hardware and runtime integration
 ## Test evidence
 
 Compiles and passes AAA unit tests
+
+## Quick start
+
+```sh
+cargo build --release
+cargo run --release -- --help
+# or install: cargo install --path .
+```
+
+## What's next
+
+- Declared next milestone: Hardware and runtime integration
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test
 
