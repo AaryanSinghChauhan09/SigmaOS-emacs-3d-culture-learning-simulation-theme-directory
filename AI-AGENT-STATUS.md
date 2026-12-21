@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-emacs-3d-culture-learning-simulation-theme-directory
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Emacs 3D culture learning simulation theme directory — SigmaOS component
 - **Implementation:** Rust — 3 source file(s), ~350 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: replace placeholder component description with real scope (2026-12-21)
+- **Working tree:** clean
 
 ## Connection status
 
