@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-culture-learning-simulation-theme-directory
 
-- **Description:** Emacs 3D culture learning simulation theme directory — SigmaOS component
+- **Description:** Emacs 3D culture learning simulation theme directory — asset-registry scaffold; theme content implementation pending
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~340 non-empty LOC
 - **Tests:** `tests/` present

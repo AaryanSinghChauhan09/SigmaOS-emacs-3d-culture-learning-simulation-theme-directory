@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-culture-learning-simulation-theme-directory Component Wiki
 
-Emacs 3D culture learning simulation theme directory — SigmaOS component
+Emacs 3D culture learning simulation theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 

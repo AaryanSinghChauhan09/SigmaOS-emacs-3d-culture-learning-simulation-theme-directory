@@ -3,7 +3,7 @@ name = "SigmaOS-emacs-3d-culture-learning-simulation-theme-directory"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Emacs 3D culture learning simulation theme directory — SigmaOS component"
+description = "Emacs 3D culture learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 upstream = []
 
 [contract]
