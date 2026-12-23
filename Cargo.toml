@@ -3,6 +3,7 @@ name = "sigmaos_emacs_3d_culture_learning_simulation_theme_directory"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-culture-learning-simulation-theme-directory"
 description = "Emacs 3D culture learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 
 [dependencies]
