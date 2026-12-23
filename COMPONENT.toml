@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Emacs 3D culture learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
